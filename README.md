@@ -63,12 +63,16 @@ The [release notes](https://github.com/Choutes-Project/Choutes-Project/releases/
 
 | | Minimum | Recommended |
 | --- | --- | --- |
-| Processor | 64-bit (x86-64) | x86-64-v2 or newer: Intel Core i5 8th generation, AMD Ryzen 5 2000 series, or newer |
-| Memory | 4 GB | 8 GB or more |
-| Storage | 40 GB | 120 GB or more on an SSD |
-| Graphics | OpenGL 3.3 | Vulkan 1.3: AMD Radeon RX 400, Intel Iris Xe or Arc, NVIDIA GeForce 16 series, or newer |
+| Processor | 64-bit (x86-64) with 2 cores | 4 cores or more with x86-64-v2: Intel Core i5 8th generation, AMD Ryzen 5 2000 series, or newer |
+| Memory | 4 GB | 8 GB; 16 GB for recent games |
+| Storage | 40 GB | 250 GB or more on an SSD |
+| Graphics | OpenGL 3.3: Intel HD Graphics 2000, AMD Radeon HD 5000, NVIDIA GeForce 400, or newer | Vulkan 1.3: AMD Radeon RX 400 series, Intel Iris Xe or Arc, NVIDIA GeForce GTX 16 or RTX 20 series, or newer |
+| Display | 1366 &times; 768 | 1920 &times; 1080 or more |
+| Internet | Not needed for the installation | Broadband, for updates, Software, and the NVIDIA driver |
 | Firmware | UEFI or BIOS, Secure Boot turned off | UEFI |
-| Installation medium | USB drive of 8 GB | USB 3 drive of 8 GB or more |
+| Installation medium | USB drive of 8 GB | USB 3 drive of 16 GB |
+
+Processors without x86-64-v2 (before about 2009) start with the Linux LTS kernel instead of XanMod. NVIDIA graphics start with the open-source Nouveau driver; after the installation, Drivers installs the NVIDIA driver for GeForce 900 series and newer.
 
 More in the Help Center: [System requirements](https://help.choutes.com/system-requirements.html).
 
