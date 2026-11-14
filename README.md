@@ -82,7 +82,6 @@ More in the Help Center: [System requirements](https://help.choutes.com/system-r
 | | |
 | --- | --- |
 | **Questions and help** | The [Help Center](https://help.choutes.com) and the [Discord server](https://discord.gg/nYdsKv7Fra) |
-| **News and videos** | [TikTok](https://www.tiktok.com/@choutes) and the [Discord server](https://discord.gg/nYdsKv7Fra) |
 | **Bug reports** | [Report a problem](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=bug_report.yml) |
 | **Suggestions** | [Suggest an idea](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=suggestion.yml) |
 | **Security problems** | Report them privately, as described in the [security policy](https://github.com/Choutes-Project/.github/blob/main/SECURITY.md) |
