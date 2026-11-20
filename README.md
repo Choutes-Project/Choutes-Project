@@ -31,11 +31,25 @@
 | **An installer that works offline** | Every application and the multimedia codecs are on the installation medium. Go online first to get the newest packages, or install without a connection. |
 | **Software** | Thousands of applications and games from Flathub and the AUR, and the updates of the whole system in one place. |
 | **Drivers** | Finds the drivers for graphics, network, sound, printers, and game controllers, including the NVIDIA driver, and installs them in one click. |
-| **Made for games** | Steam and Proton run Windows games out of the box. Gaming mode turns on by itself when a game starts, and the XanMod kernel keeps the system responsive, with the LTS kernel as a fallback. |
-| **Updates you can trust** | Every package of Choutes Project is signed. On Btrfs, a snapshot is saved before and after every system update, and every new KDE Plasma version is tested before it reaches your computer. |
+| **Made for games** | Steam and Proton run Windows games out of the box. Gaming mode turns on by itself when a game starts, and Game Center brings your games, launchers, Proton versions, and the performance overlay together. |
+| **Its own kernel** | `linux-choutesproject`, built for processors with x86-64-v3, and `linux-choutesproject-lts` for older processors. Every computer gets the one that suits it, and Kernel Manager switches between them. |
+| **Updates you can trust** | Every package of Choutes Project is signed, and the Arch Linux packages come from a fixed, tested date. Restore Points go back to the system before a change, and updates can be paused for up to a month. |
 | **Reset System** | Puts the computer back to a fresh, up-to-date Choutes Project, as it was right after the installation. |
-| **Welcome and Cleaner** | Welcome walks you through drivers, updates, and apps after the first login; Cleaner removes old packages, caches, and logs once a week by itself. |
-| **A desktop of its own** | Light or dark with the accent colour you like: the panel, the folders, the login screen, the boot screen, and the apps follow along. |
+| **Welcome, Cleaner, and System Health** | Welcome is the home of the computer; Cleaner removes old packages, caches, and logs once a week by itself; System Health checks the disks, updates, services, and more, and says what helps. |
+| **Windows programs** | Windows App Support opens .exe and .msi files with Wine, and games with Proton. |
+| **A desktop of its own** | Light or dark with the accent colour you like: the panel, the folders, the window decoration, the login and lock screens, the boot screen, and the apps follow along, with the Choutes Project stick figure. |
+
+## What's new
+
+Choutes Project gets better between versions, through updates in Software. Recent updates for installed computers:
+
+- **The Choutes Project kernels:** `linux-choutesproject` 7.3 and `linux-choutesproject-lts` 6.18, chosen by the processor, with Kernel Manager.
+- **New applications:** Game Center, Restore Points, System Health, and Windows App Support.
+- **Software:** an install queue, screenshots, and updates that can be paused for up to a month.
+- **A stable base:** the Arch Linux packages come from one tested date, with KDE Plasma 6.8.
+- **A fresh look:** the new logo, the window decoration, the login and lock screens, wallpapers, sounds, and the stick figure in new scenes.
+
+The next installation image is being prepared. Until then, the download is version 2026.11.14, and every update above arrives in Software after the installation.
 
 <table>
   <tr>
@@ -73,7 +87,7 @@ The [release notes](https://github.com/Choutes-Project/Choutes-Project/releases/
 | Firmware | UEFI or BIOS, Secure Boot turned off | UEFI |
 | Installation medium | USB drive of 8 GB | USB 3 drive of 16 GB |
 
-Processors without x86-64-v2 (before about 2009) start with the Linux LTS kernel instead of XanMod. NVIDIA graphics start with the open-source Nouveau driver; after the installation, Drivers installs the NVIDIA driver for GeForce 900 series and newer.
+Processors with x86-64-v3 (Intel Core 4th generation, AMD Ryzen, and newer) run the Choutes Project kernel; older processors run the Choutes Project LTS kernel. NVIDIA graphics start with the open-source Nouveau driver; after the installation, Drivers installs the NVIDIA driver for GeForce 900 series and newer.
 
 More in the Help Center: [System requirements](https://help.choutes.com/system-requirements.html).
 
