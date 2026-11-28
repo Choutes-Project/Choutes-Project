@@ -6,6 +6,7 @@
   <a href="https://choutes.com/download.html"><b>Download</b></a> &nbsp;&middot;&nbsp;
   <a href="https://help.choutes.com"><b>Help Center</b></a> &nbsp;&middot;&nbsp;
   <a href="https://discord.gg/nYdsKv7Fra"><b>Discord</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://blog.choutes.com"><b>News</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.tiktok.com/@choutes"><b>TikTok</b></a> &nbsp;&middot;&nbsp;
   <a href="https://sociabuzz.com/choutesproject/tribe"><b>Donate</b></a>
 </p>
@@ -49,7 +50,7 @@
 - **The look:** the official logo everywhere, the Choutes cursors, Breeze window decorations in the Choutes Project colours, and wallpapers that change by themselves.
 - **Reset System** is no longer an application: Restore Points takes the system back, and a fresh start is a new installation.
 
-Computers that already run Choutes Project receive these updates in Software; there is no need to install again. Computers with 2026.11.14 run `sudo /usr/lib/choutes/system-update choutes choutes-release` once, then update in Software. Read the [release notes](https://github.com/Choutes-Project/Choutes-Project/releases/tag/2026.11.28) and the [News & Updates](https://choutes.com/whats-new.html) page.
+Computers that already run Choutes Project receive these updates in Software; there is no need to install again. Computers with 2026.11.14 run `sudo /usr/lib/choutes/system-update choutes choutes-release` once, then update in Software. Read the [release notes](https://github.com/Choutes-Project/Choutes-Project/releases/tag/2026.11.28) and the [News & Updates](https://blog.choutes.com) page.
 
 <table>
   <tr>
@@ -88,6 +89,7 @@ Download Choutes Project only from **[choutes.com](https://choutes.com/download.
 | MediaFire | [2026.11.28](https://www.mediafire.com/folder/1qqgrrjvliosa/2026.11.28) |
 | Google Drive | [2026.11.28](https://drive.google.com/drive/folders/1BNFvrvDOujTtSnHewXNxzLM-Vs-Wb8xk?usp=sharing) |
 | Gofile | [2026.11.28](https://gofile.io/d/NGnK4SdR) |
+| MEGA | [2026.11.28](https://mega.nz/folder/F7YyBRLC#5RSZS8GakhKJhAvc_2W2CA) |
 
 | Image | Size | SHA-256 |
 | --- | --- | --- |
@@ -119,7 +121,8 @@ More in the Help Center: [System requirements](https://help.choutes.com/system-r
 | | |
 | --- | --- |
 | **Questions and help** | The [Help Center](https://help.choutes.com) and the [Discord server](https://discord.gg/nYdsKv7Fra) |
-| **Bug reports** | [Report a problem](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=bug_report.yml) |
+| **Bug reports** | The #bug-reports channel on the [Discord server](https://discord.gg/nYdsKv7Fra) is the fastest; [GitHub issues](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=bug_report.yml) work too |
+| **Reviews** | [Write a review on SourceForge](https://sourceforge.net/projects/choutes-project/reviews/) |
 | **Suggestions** | [Suggest an idea](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=suggestion.yml) |
 | **Security problems** | Report them privately, as described in the [security policy](https://github.com/Choutes-Project/.github/blob/main/SECURITY.md) |
 | **Contact** | [admin@choutes.com](mailto:admin@choutes.com) |
@@ -128,7 +131,7 @@ More in the Help Center: [System requirements](https://help.choutes.com/system-r
 
 <img src="assets/mascot-wave.svg" alt="" width="56" align="right">
 
-Choutes Project is an independent project. Donations go to its development: more time for new features and fixes, and testing on more hardware. [Donate through Sociabuzz](https://sociabuzz.com/choutesproject/tribe), or help other users on the [Discord server](https://discord.gg/nYdsKv7Fra) and tell your friends about Choutes Project.
+Choutes Project is an independent project, and it is free and stays free. A donation is a way to say thank you: it gives me more time for new features and fixes, and for testing on more hardware. [Donate through Sociabuzz](https://sociabuzz.com/choutesproject/tribe), or help other users on the [Discord server](https://discord.gg/nYdsKv7Fra) and tell your friends about Choutes Project.
 
 ## Repositories
 
