@@ -18,7 +18,7 @@
 
 ## What is Choutes Project?
 
-**Choutes Project** is an operating system for desktop and laptop computers, made for gaming and everyday computing. It is built on Arch Linux, with a KDE Plasma desktop of its own, and comes with the drivers, Steam, and the applications most people need, ready from the first start. It is free to download and use.
+**Choutes Project** is an operating system for desktop and laptop computers, made for gaming and everyday computing. It is built on Arch Linux, with the KDE Plasma desktop set up and themed for it, and comes with the drivers, Steam, and the applications most people need, ready from the first start. It is free to download and use.
 
 ## Highlights
 
@@ -33,7 +33,7 @@
 | **Updates you can trust** | Every package of Choutes Project is signed, and the Arch Linux packages come from one fixed, tested date. Restore Points go back to the system before a change. |
 | **Welcome, Cleaner, System Health, and Task Manager** | Welcome is the home of the computer; Cleaner removes old packages, caches, and logs once a week by itself; System Health checks the disks, updates, services, and more; Mission Center opens with Ctrl+Shift+Esc. |
 | **Windows programs** | Windows App Support opens .exe and .msi files with Wine, and games with Proton. |
-| **A desktop of its own** | Choutes Dark or Choutes Light with the accent colour you like, the Choutes cursors, wallpapers that change by themselves, and the official Choutes Project logo from the boot menu to the desktop. |
+| **The Choutes Project look** | Choutes Dark or Choutes Light with the accent colour you like, the Choutes cursors, wallpapers that change by themselves, and the official Choutes Project logo from the boot menu to the desktop. |
 
 <p align="center">
   <img src="assets/screenshots/desktop.jpg" alt="The Choutes Project desktop" width="100%">
