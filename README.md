@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://choutes.com/download.html"><b>Download</b></a> &nbsp;&middot;&nbsp;
-  <a href="https://help.choutes.com"><b>Wiki</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://help.choutes.com"><b>Help Center</b></a> &nbsp;&middot;&nbsp;
   <a href="https://discord.gg/nYdsKv7Fra"><b>Discord</b></a> &nbsp;&middot;&nbsp;
   <a href="https://blog.choutes.com"><b>News</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.tiktok.com/@choutes"><b>TikTok</b></a> &nbsp;&middot;&nbsp;
@@ -95,7 +95,7 @@ Download Choutes Project only from **[choutes.com](https://choutes.com/download.
 | --- | --- | --- |
 | `choutes-project-2026.11.28-stable-x86_64.iso` | 4.8 GB | `b9541a4c698d68a2d4f10db4035c3152d77dcbc9a42f83eb468547bd8c680549` |
 
-Check the SHA-256 checksum before you write the image to a USB drive; the [Wiki](https://help.choutes.com/download.html) explains how, and how to [create a USB installation drive](https://help.choutes.com/usb.html). The installation needs an internet connection.
+Check the SHA-256 checksum before you write the image to a USB drive; the [Help Center](https://help.choutes.com/download.html) explains how, and how to [create a USB installation drive](https://help.choutes.com/usb.html). The installation needs an internet connection.
 
 A new version arrives on installed computers as a normal update in Software: there is no need to download or install Choutes Project again.
 
@@ -114,13 +114,13 @@ A new version arrives on installed computers as a normal update in Software: the
 
 Processors with x86-64-v3 (Intel Core 4th generation, AMD Ryzen, and newer) can use the modern Choutes Project kernel; every processor can use the Choutes Project LTS kernel. NVIDIA graphics are not supported: there is no NVIDIA driver, and a computer with only NVIDIA graphics cannot be installed. Laptops with Intel or AMD graphics and an extra NVIDIA chip use their Intel or AMD graphics.
 
-More in the Wiki: [System requirements](https://help.choutes.com/system-requirements.html).
+More in the Help Center: [System requirements](https://help.choutes.com/system-requirements.html).
 
 ## Help and feedback
 
 | | |
 | --- | --- |
-| **Questions and help** | The [Wiki](https://help.choutes.com) and the [Discord server](https://discord.gg/nYdsKv7Fra) |
+| **Questions and help** | The [Help Center](https://help.choutes.com) and the [Discord server](https://discord.gg/nYdsKv7Fra) |
 | **Bug reports** | The #bug-reports channel on the [Discord server](https://discord.gg/nYdsKv7Fra) is the fastest; [GitHub issues](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=bug_report.yml) work too |
 | **Reviews** | [Write a review on SourceForge](https://sourceforge.net/projects/choutes-project/reviews/) |
 | **Suggestions** | [Suggest an idea](https://github.com/Choutes-Project/Choutes-Project/issues/new?template=suggestion.yml) |
