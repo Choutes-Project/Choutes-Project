@@ -3,8 +3,8 @@ contact_links:
   - name: Questions and help
     url: https://discord.gg/nYdsKv7Fra
     about: Ask the Choutes Project community on Discord.
-  - name: Help Center
-    url: https://help.choutes.com
+  - name: Wiki
+    url: https://wiki.choutes.com
     about: Guides and answers to common questions.
   - name: Security problem
     url: https://github.com/Choutes-Project/.github/blob/main/SECURITY.md
