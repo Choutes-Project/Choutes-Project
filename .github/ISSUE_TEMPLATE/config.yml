@@ -7,5 +7,5 @@ contact_links:
     url: https://help.choutes.com
     about: Guides and answers to common questions.
   - name: Security problem
-    url: https://github.com/Choutes-Project/.github/blob/main/SECURITY.md
+    url: https://github.com/ChoutesOS/.github/blob/main/SECURITY.md
     about: Report security problems privately, not in an issue.

@@ -1,13 +1,13 @@
 name: Bug report
-description: Something in Choutes Project does not work as it should
+description: Something in ChoutesOS does not work as it should
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping to improve Choutes Project. Search the [open issues](https://github.com/Choutes-Project/Choutes-Project/issues) first: if the problem is already reported, add what you know there.
-        Security problems are reported privately, as described in the [security policy](https://github.com/Choutes-Project/.github/blob/main/SECURITY.md).
+        Thank you for helping to improve ChoutesOS. Search the [open issues](https://github.com/ChoutesOS/ChoutesOS/issues) first: if the problem is already reported, add what you know there.
+        Security problems are reported privately, as described in the [security policy](https://github.com/ChoutesOS/.github/blob/main/SECURITY.md).
   - type: textarea
     id: what
     attributes:
@@ -28,7 +28,7 @@ body:
   - type: dropdown
     id: area
     attributes:
-      label: Part of Choutes Project
+      label: Part of ChoutesOS
       options:
         - Installer
         - First start (account and look)
@@ -45,7 +45,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Choutes Project version
+      label: ChoutesOS version
       description: Run `cat /etc/os-release` in Konsole and copy the VERSION_ID line, for example 2026.11.14.
     validations:
       required: true
